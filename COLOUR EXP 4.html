@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Train Reservation System</title>
+<style>
+body {
+ margin:0;
+ font-family:Arial;
+ background:linear-gradient(120deg,#001d3d,#0077b6,#90e0ef);
+ color:#001d3d;
+}
+header {
+ background:#001d3d;
+ color:white;
+ text-align:center;
+ padding:22px;
+}
+nav {
+ background:#0077b6;
+ padding:15px;
+ text-align:center;
+}
+nav a {
+ color:white;
+ margin:15px;
+ text-decoration:none;
+}
+.hero img {
+ width:100%;
+ height:350px;
+ object-fit:cover;
+}
+.container {
+ background:#eaf8ff;
+ width:75%;
+ margin:25px auto;
+ padding:25px;
+ border-radius:15px;
+}
+input,select,textarea {
+ width:95%;
+ padding:12px;
+ margin:8px 0 15px;
+ border:1px solid #90caf9;
+ border-radius:7px;
+}
+button {
+ background:#0077b6;
+ color:white;
+ padding:12px 25px;
+ border:0;
+ border-radius:7px;
+}
+h2 {color:#005f91;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🚆 Indian Rail Reservation</h1>
+<p>Your Journey Begins Here</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Search Train</a>
+<a href="#">PNR Status</a>
+<a href="#">My Booking</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="hero">
+<img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3">
+</div>
+
+<div class="container">
+<h2>Passenger Registration</h2>
+<form>
+
+<label>Passenger Name</label>
+<input type="text">
+
+<label>Email Address</label>
+<input type="email">
+
+<label>Mobile Number</label>
+<input type="tel">
+
+<label>Password</label>
+<input type="password">
+
+<h2>Train Reservation Details</h2>
+
+<label>From Station</label>
+<input type="text" placeholder="Origin station">
+
+<label>To Station</label>
+<input type="text" placeholder="Destination station">
+
+<label>Date of Journey</label>
+<input type="date">
+
+<label>Train Number</label>
+<input type="text">
+
+<label>Train Name</label>
+<input type="text">
+
+<label>Travel Class</label>
+<select>
+<option>First AC</option>
+<option>Second AC</option>
+<option>Third AC</option>
+<option>Sleeper</option>
+<option>Second Sitting</option>
+</select>
+
+<label>Number of Passengers</label>
+<input type="number" min="1">
+
+<label>Passenger Age</label>
+<input type="number">
+
+<label>Gender</label>
+<select>
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+
+<label>Berth Preference</label>
+<select>
+<option>Lower</option>
+<option>Middle</option>
+<option>Upper</option>
+<option>Side Lower</option>
+<option>No Preference</option>
+</select>
+
+<label>Payment Mode</label>
+<select>
+<option>UPI</option>
+<option>Debit Card</option>
+<option>Credit Card</option>
+<option>Net Banking</option>
+<option>Offline</option>
+</select>
+
+<h2>PNR Enquiry</h2>
+<label>Enter PNR Number</label>
+<input type="text">
+
+<button type="submit">Reserve Ticket</button>
+<button type="reset">Clear</button>
+</form>
+</div>
+</body>
+</html>

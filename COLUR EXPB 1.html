@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Library Management System</title>
+<style>
+body {
+  margin:0;
+  font-family:Arial;
+  background:linear-gradient(120deg,#240046,#6930c3,#80ffdb);
+  color:white;
+}
+header {
+  text-align:center;
+  padding:20px;
+  background:#10002b;
+}
+nav {
+  background:#5a189a;
+  padding:15px;
+  text-align:center;
+}
+nav a {
+  color:white;
+  margin:15px;
+  text-decoration:none;
+  font-weight:bold;
+}
+.hero img {
+  width:100%;
+  height:330px;
+  object-fit:cover;
+}
+.container {
+  background:rgba(255,255,255,0.95);
+  color:#240046;
+  width:75%;
+  margin:25px auto;
+  padding:25px;
+  border-radius:15px;
+}
+input,select,textarea {
+  width:95%;
+  padding:11px;
+  margin:8px 0 15px;
+  border:1px solid #aaa;
+  border-radius:6px;
+}
+button {
+  background:#6930c3;
+  color:white;
+  padding:12px 25px;
+  border:0;
+  border-radius:7px;
+  cursor:pointer;
+}
+h2 {color:#6930c3;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>📚 Knowledge World Library</h1>
+<p>Read • Learn • Grow</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Books</a>
+<a href="#">Register</a>
+<a href="#">My Books</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="hero">
+<img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66">
+</div>
+
+<div class="container">
+<h2>Student Registration</h2>
+<form>
+<label>Student Name</label>
+<input type="text" placeholder="Enter your name">
+
+<label>Email Address</label>
+<input type="email" placeholder="Enter email">
+
+<label>Password</label>
+<input type="password">
+
+<label>Department</label>
+<select>
+<option>Select Department</option>
+<option>Biomedical Engineering</option>
+<option>Computer Science</option>
+<option>Mechanical Engineering</option>
+<option>Electronics</option>
+</select>
+
+<label>Register Number</label>
+<input type="text">
+
+<label>Year of Study</label>
+<select>
+<option>First Year</option>
+<option>Second Year</option>
+<option>Third Year</option>
+<option>Final Year</option>
+</select>
+
+<h2>Book Search and Issue</h2>
+
+<label>Book Name</label>
+<input type="text" placeholder="Enter book name">
+
+<label>Book Category</label>
+<select>
+<option>Science</option>
+<option>Engineering</option>
+<option>Medical</option>
+<option>Computer Science</option>
+<option>Fiction</option>
+</select>
+
+<label>Issue Date</label>
+<input type="date">
+
+<label>Return Date</label>
+<input type="date">
+
+<label>Book ID</label>
+<input type="text">
+
+<label>Additional Message</label>
+<textarea rows="3"></textarea>
+
+<button type="submit">Register</button>
+<button type="reset">Clear</button>
+</form>
+</div>
+</body>
+</html>

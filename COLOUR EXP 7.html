@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Glamour Beauty Parlour</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(rgba(65,0,70,.65),rgba(65,0,70,.65)),
+    url("https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1600") center/cover fixed;
+    color: white;
+}
+header {
+    text-align: center;
+    padding: 25px;
+    background: rgba(120,40,120,.7);
+}
+nav {
+    text-align: center;
+    padding: 15px;
+    background: rgba(180,70,160,.7);
+}
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+}
+.form-container {
+    background: rgba(255,255,255,.94);
+    color: #54234f;
+    width: 85%;
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 15px;
+}
+input,select,textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+button {
+    background: #a83291;
+    color: white;
+    border: 0;
+    padding: 13px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Glamour Beauty Parlour</h1>
+<p>Feel Beautiful, Look Beautiful</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#registration">Services</a>
+<a href="#registration">Appointment</a>
+</nav>
+
+<div class="form-container" id="registration">
+<h2>Customer Registration Form</h2>
+<form>
+<label>Customer Name</label>
+<input type="text" placeholder="Enter your name" required>
+
+<label>Email Address</label>
+<input type="email" placeholder="Enter email">
+
+<label>Mobile Number</label>
+<input type="tel" placeholder="Enter mobile number" required>
+
+<label>Age</label>
+<input type="number" min="1" max="100">
+
+<label>Gender</label>
+<select>
+<option>Female</option>
+<option>Male</option>
+<option>Other</option>
+</select>
+
+<label>Select Beauty Service</label>
+<select>
+<option>Hair Cutting</option>
+<option>Hair Styling</option>
+<option>Hair Spa</option>
+<option>Facial</option>
+<option>Bridal Makeup</option>
+<option>Manicure</option>
+<option>Pedicure</option>
+<option>Threading</option>
+</select>
+
+<label>Select Stylist</label>
+<select>
+<option>Any Available Stylist</option>
+<option>Priya</option>
+<option>Anjali</option>
+<option>Divya</option>
+</select>
+
+<label>Appointment Date</label>
+<input type="date" required>
+
+<label>Appointment Time</label>
+<input type="time" required>
+
+<label>Select Package</label>
+<select>
+<option>Basic Package</option>
+<option>Premium Package</option>
+<option>Bridal Package</option>
+</select>
+
+<label>Special Requirements</label>
+<textarea placeholder="Enter your requirements"></textarea>
+
+<label>Payment Method</label>
+<select>
+<option>UPI</option>
+<option>Cash at Parlour</option>
+<option>Credit Card</option>
+<option>Debit Card</option>
+</select>
+
+<button type="submit">Book Appointment</button>
+</form>
+</div>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Flight Reservation System</title>
+<style>
+body {
+ margin:0;
+ font-family:Arial;
+ background:linear-gradient(120deg,#10102d,#343a80,#f4b942);
+ color:#202044;
+}
+header {
+ background:#10102d;
+ color:white;
+ text-align:center;
+ padding:22px;
+}
+nav {
+ background:#343a80;
+ padding:15px;
+ text-align:center;
+}
+nav a {
+ color:white;
+ margin:15px;
+ text-decoration:none;
+}
+.hero img {
+ width:100%;
+ height:350px;
+ object-fit:cover;
+}
+.container {
+ background:#fff9e9;
+ width:75%;
+ margin:25px auto;
+ padding:25px;
+ border-radius:15px;
+}
+input,select,textarea {
+ width:95%;
+ padding:12px;
+ margin:8px 0 15px;
+ border:1px solid #d8b65c;
+ border-radius:7px;
+}
+button {
+ background:#343a80;
+ color:white;
+ padding:12px 25px;
+ border:0;
+ border-radius:7px;
+}
+h2 {color:#343a80;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>✈️ SkyWay Airlines</h1>
+<p>Explore the World with Comfort</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Search Flights</a>
+<a href="#">Destinations</a>
+<a href="#">My Tickets</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="hero">
+<img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05">
+</div>
+
+<div class="container">
+<h2>Customer Registration</h2>
+<form>
+
+<label>Full Name</label>
+<input type="text">
+
+<label>Email Address</label>
+<input type="email">
+
+<label>Mobile Number</label>
+<input type="tel">
+
+<label>Password</label>
+<input type="password">
+
+<h2>Flight Search and Booking</h2>
+
+<label>Departure City</label>
+<input type="text" placeholder="From">
+
+<label>Destination City</label>
+<input type="text" placeholder="To">
+
+<label>Departure Date</label>
+<input type="date">
+
+<label>Return Date</label>
+<input type="date">
+
+<label>Trip Type</label>
+<select>
+<option>One Way</option>
+<option>Round Trip</option>
+<option>Multi City</option>
+</select>
+
+<label>Travel Class</label>
+<select>
+<option>Economy</option>
+<option>Premium Economy</option>
+<option>Business Class</option>
+<option>First Class</option>
+</select>
+
+<label>Number of Adults</label>
+<input type="number" min="1">
+
+<label>Number of Children</label>
+<input type="number" min="0">
+
+<label>Seat Preference</label>
+<select>
+<option>Window</option>
+<option>Aisle</option>
+<option>Middle</option>
+</select>
+
+<label>Meal Preference</label>
+<select>
+<option>Vegetarian</option>
+<option>Non Vegetarian</option>
+<option>Vegan</option>
+<option>No Meal</option>
+</select>
+
+<label>Payment Method</label>
+<select>
+<option>UPI</option>
+<option>Debit Card</option>
+<option>Credit Card</option>
+<option>Net Banking</option>
+</select>
+
+<label>Special Assistance</label>
+<select>
+<option>Not Required</option>
+<option>Wheelchair Assistance</option>
+<option>Special Meal</option>
+</select>
+
+<label>Travel Instructions</label>
+<textarea rows="3"></textarea>
+
+<button type="submit">Book Flight</button>
+<button type="reset">Clear</button>
+</form>
+</div>
+</body>
+</html>

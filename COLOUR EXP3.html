@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Online Bus Booking</title>
+<style>
+body {
+ margin:0;
+ font-family:Arial;
+ background:linear-gradient(120deg,#004d40,#26a69a,#b2dfdb);
+ color:#00332e;
+}
+header {
+ background:#004d40;
+ color:white;
+ text-align:center;
+ padding:22px;
+}
+nav {
+ background:#00796b;
+ padding:15px;
+ text-align:center;
+}
+nav a {
+ color:white;
+ margin:15px;
+ text-decoration:none;
+}
+.hero img {
+ width:100%;
+ height:350px;
+ object-fit:cover;
+}
+.container {
+ background:#e0f2f1;
+ width:75%;
+ margin:25px auto;
+ padding:25px;
+ border-radius:15px;
+}
+input,select,textarea {
+ width:95%;
+ padding:12px;
+ margin:8px 0 15px;
+ border:1px solid #80cbc4;
+ border-radius:7px;
+}
+button {
+ background:#00796b;
+ color:white;
+ padding:12px 25px;
+ border:0;
+ border-radius:7px;
+}
+h2 {color:#00695c;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🚌 GreenLine Bus Travels</h1>
+<p>Travel Safe • Travel Smart</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Bus Search</a>
+<a href="#">Routes</a>
+<a href="#">My Tickets</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="hero">
+<img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e">
+</div>
+
+<div class="container">
+<h2>Passenger Registration</h2>
+<form>
+
+<label>Passenger Name</label>
+<input type="text">
+
+<label>Email ID</label>
+<input type="email">
+
+<label>Mobile Number</label>
+<input type="tel">
+
+<label>Password</label>
+<input type="password">
+
+<h2>Journey Details</h2>
+
+<label>From</label>
+<select>
+<option>Select Starting Point</option>
+<option>Chennai</option>
+<option>Hyderabad</option>
+<option>Bangalore</option>
+<option>Vijayawada</option>
+</select>
+
+<label>To</label>
+<select>
+<option>Select Destination</option>
+<option>Hyderabad</option>
+<option>Chennai</option>
+<option>Vijayawada</option>
+<option>Coimbatore</option>
+</select>
+
+<label>Journey Date</label>
+<input type="date">
+
+<label>Departure Time</label>
+<input type="time">
+
+<label>Bus Type</label>
+<select>
+<option>AC Sleeper</option>
+<option>Non AC Sleeper</option>
+<option>Volvo Multi-Axle</option>
+<option>AC Seater</option>
+</select>
+
+<label>Number of Seats</label>
+<input type="number" min="1" max="6">
+
+<label>Seat Preference</label>
+<select>
+<option>Window</option>
+<option>Aisle</option>
+<option>Lower Berth</option>
+<option>Upper Berth</option>
+</select>
+
+<label>Passenger Age</label>
+<input type="number">
+
+<label>Gender</label>
+<select>
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+
+<label>Payment Method</label>
+<select>
+<option>UPI</option>
+<option>Debit Card</option>
+<option>Credit Card</option>
+<option>Net Banking</option>
+</select>
+
+<label>Comments</label>
+<textarea rows="3"></textarea>
+
+<button type="submit">Book Bus Ticket</button>
+<button type="reset">Clear</button>
+</form>
+</div>
+</body>
+</html>

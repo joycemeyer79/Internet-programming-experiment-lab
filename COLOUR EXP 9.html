@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>TechSavvy Electronics</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(rgba(0,15,45,.72),rgba(0,15,45,.72)),
+    url("https://images.unsplash.com/photo-1498049794561-7780e7231661?w=1600") center/cover fixed;
+    color: white;
+}
+header {
+    text-align: center;
+    padding: 25px;
+    background: rgba(10,30,60,.7);
+}
+nav {
+    text-align: center;
+    padding: 15px;
+    background: rgba(0,100,180,.7);
+}
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+}
+.form-container {
+    background: rgba(255,255,255,.94);
+    color: #172b4d;
+    width: 85%;
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 15px;
+}
+input,select,textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+button {
+    background: #0077b6;
+    color: white;
+    border: 0;
+    padding: 13px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>TechSavvy Electronics</h1>
+<p>Your One Stop Online Electronics Store</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#registration">Products</a>
+<a href="#registration">Shopping</a>
+</nav>
+
+<div class="form-container" id="registration">
+<h2>Customer Registration and Order Form</h2>
+<form>
+<label>Customer Name</label>
+<input type="text" placeholder="Enter your name" required>
+
+<label>Email Address</label>
+<input type="email" placeholder="Enter email" required>
+
+<label>Mobile Number</label>
+<input type="tel" placeholder="Enter mobile number" required>
+
+<label>Product Category</label>
+<select>
+<option>Smartphones</option>
+<option>Laptops</option>
+<option>Tablets</option>
+<option>Headphones</option>
+<option>Smart Watches</option>
+<option>Accessories</option>
+</select>
+
+<label>Product Name</label>
+<input type="text" placeholder="Enter product name">
+
+<label>Brand</label>
+<select>
+<option>Apple</option>
+<option>Samsung</option>
+<option>Dell</option>
+<option>HP</option>
+<option>Lenovo</option>
+<option>Sony</option>
+</select>
+
+<label>Product Colour</label>
+<input type="text" placeholder="Enter colour">
+
+<label>Quantity</label>
+<input type="number" min="1" value="1">
+
+<label>Price Range</label>
+<select>
+<option>Below Rs. 5,000</option>
+<option>Rs. 5,000 - Rs. 15,000</option>
+<option>Rs. 15,000 - Rs. 30,000</option>
+<option>Above Rs. 30,000</option>
+</select>
+
+<label>Delivery Address</label>
+<textarea placeholder="Enter complete address"></textarea>
+
+<label>Delivery Option</label>
+<select>
+<option>Standard Delivery</option>
+<option>Express Delivery</option>
+</select>
+
+<label>Payment Method</label>
+<select>
+<option>UPI</option>
+<option>Credit Card</option>
+<option>Debit Card</option>
+<option>Cash on Delivery</option>
+</select>
+
+<button type="submit">Place Order</button>
+</form>
+</div>
+</body>
+</html>

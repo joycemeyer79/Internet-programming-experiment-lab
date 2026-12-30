@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MedCare Hospital Appointment</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+
+            /* Hospital background image */
+            background:
+            linear-gradient(rgba(0, 35, 65, 0.65),
+                            rgba(0, 35, 65, 0.65)),
+            url("https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=1600")
+            center center / cover fixed;
+
+            min-height: 100vh;
+        }
+
+        header {
+            background: rgba(0, 80, 120, 0.9);
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        nav {
+            background: #00a6a6;
+            padding: 14px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 650px;
+            margin: 30px auto;
+            background: rgba(255, 255, 255, 0.96);
+            color: #123;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px #001a33;
+        }
+
+        h2 {
+            text-align: center;
+            color: #007c91;
+        }
+
+        label {
+            display: block;
+            margin-top: 13px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 11px;
+            margin-top: 6px;
+            border: 1px solid #9bb;
+            border-radius: 6px;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            margin-top: 22px;
+            background: #008cba;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #005f80;
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🏥 MedCare Multispeciality Hospital</h1>
+    <p>Your Health Is Our Priority</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Doctors</a>
+    <a href="#">Departments</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <h2>Patient Appointment Registration</h2>
+
+    <form>
+
+        <label>Patient Name:</label>
+        <input type="text" placeholder="Enter patient name" required>
+
+        <label>Email Address:</label>
+        <input type="email" placeholder="Enter email" required>
+
+        <label>Mobile Number:</label>
+        <input type="tel" placeholder="Enter mobile number" required>
+
+        <label>Age:</label>
+        <input type="number" min="1" max="120" placeholder="Enter age">
+
+        <label>Gender:</label>
+        <select>
+            <option>Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+
+        <label>Blood Group:</label>
+        <select>
+            <option>Select Blood Group</option>
+            <option>A+</option>
+            <option>A-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>O+</option>
+            <option>O-</option>
+            <option>AB+</option>
+            <option>AB-</option>
+        </select>
+
+        <label>Medical Department:</label>
+        <select>
+            <option>Select Department</option>
+            <option>Cardiology</option>
+            <option>Neurology</option>
+            <option>Orthopaedics</option>
+            <option>Dermatology</option>
+            <option>General Medicine</option>
+            <option>Paediatrics</option>
+            <option>Gynaecology</option>
+        </select>
+
+        <label>Select Doctor:</label>
+        <select>
+            <option>Select Doctor</option>
+            <option>Dr. Kumar</option>
+            <option>Dr. Priya</option>
+            <option>Dr. Rajesh</option>
+            <option>Dr. Anitha</option>
+        </select>
+
+        <label>Appointment Date:</label>
+        <input type="date" required>
+
+        <label>Appointment Time:</label>
+        <input type="time">
+
+        <label>Appointment Type:</label>
+        <select>
+            <option>Select Type</option>
+            <option>Normal Consultation</option>
+            <option>Emergency</option>
+            <option>Follow-up</option>
+        </select>
+
+        <label>Describe Your Symptoms:</label>
+        <textarea rows="4" placeholder="Enter your health problems"></textarea>
+
+        <label>Payment Method:</label>
+        <select>
+            <option>Select Payment Method</option>
+            <option>Cash</option>
+            <option>Credit Card</option>
+            <option>Debit Card</option>
+            <option>UPI</option>
+        </select>
+
+        <button type="submit">Book Appointment</button>
+
+    </form>
+
+</div>
+
+<footer>
+    <p>© 2026 MedCare Hospital | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sweet Cake Shop</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(rgba(100,0,40,.65),rgba(100,0,40,.65)),
+    url("https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1600") center/cover fixed;
+    color: white;
+}
+header {
+    text-align: center;
+    padding: 25px;
+    background: rgba(120,20,65,.7);
+}
+nav {
+    text-align: center;
+    padding: 15px;
+    background: rgba(220,50,120,.7);
+}
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+}
+.form-container {
+    background: rgba(255,255,255,.94);
+    color: #57203c;
+    width: 85%;
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 15px;
+}
+input,select,textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+button {
+    background: #d63384;
+    color: white;
+    border: 0;
+    padding: 13px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Sweet Cake Shop</h1>
+<p>Order Your Favourite Cakes Online</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#registration">Order Cake</a>
+<a href="#registration">Contact</a>
+</nav>
+
+<div class="form-container" id="registration">
+<h2>Customer Registration and Cake Order</h2>
+<form>
+<label>Customer Name</label>
+<input type="text" placeholder="Enter your name" required>
+
+<label>Email Address</label>
+<input type="email" placeholder="Enter email" required>
+
+<label>Mobile Number</label>
+<input type="tel" placeholder="Enter mobile number" required>
+
+<label>Cake Category</label>
+<select>
+<option>Birthday Cake</option>
+<option>Wedding Cake</option>
+<option>Anniversary Cake</option>
+<option>Custom Cake</option>
+</select>
+
+<label>Cake Flavour</label>
+<select>
+<option>Chocolate</option>
+<option>Vanilla</option>
+<option>Black Forest</option>
+<option>Red Velvet</option>
+<option>Butterscotch</option>
+</select>
+
+<label>Cake Weight</label>
+<select>
+<option>Half Kg</option>
+<option>1 Kg</option>
+<option>2 Kg</option>
+<option>3 Kg</option>
+</select>
+
+<label>Cake Shape</label>
+<select>
+<option>Round</option>
+<option>Square</option>
+<option>Heart Shape</option>
+</select>
+
+<label>Quantity</label>
+<input type="number" min="1" value="1">
+
+<label>Message on Cake</label>
+<textarea placeholder="Enter cake message"></textarea>
+
+<label>Delivery Date</label>
+<input type="date" required>
+
+<label>Delivery Address</label>
+<textarea placeholder="Enter address"></textarea>
+
+<label>Payment Method</label>
+<select>
+<option>UPI</option>
+<option>Cash on Delivery</option>
+<option>Credit Card</option>
+<option>Debit Card</option>
+</select>
+
+<button type="submit">Place Cake Order</button>
+</form>
+</div>
+</body>
+</html>

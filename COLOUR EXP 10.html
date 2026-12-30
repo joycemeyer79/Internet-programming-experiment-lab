@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>StyleHub Fashion Store</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(rgba(65,0,45,.68),rgba(65,0,45,.68)),
+    url("https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1600") center/cover fixed;
+    color: white;
+}
+header {
+    text-align: center;
+    padding: 25px;
+    background: rgba(100,20,70,.7);
+}
+nav {
+    text-align: center;
+    padding: 15px;
+    background: rgba(180,40,120,.7);
+}
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+}
+.form-container {
+    background: rgba(255,255,255,.94);
+    color: #582040;
+    width: 85%;
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 15px;
+}
+input,select,textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+button {
+    background: #a83279;
+    color: white;
+    border: 0;
+    padding: 13px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>StyleHub Fashion Store</h1>
+<p>Discover Your Style, Wear Your Confidence</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#registration">Collections</a>
+<a href="#registration">Shopping</a>
+</nav>
+
+<div class="form-container" id="registration">
+<h2>Customer Registration and Shopping Form</h2>
+<form>
+<label>Customer Name</label>
+<input type="text" placeholder="Enter your name" required>
+
+<label>Email Address</label>
+<input type="email" placeholder="Enter email" required>
+
+<label>Mobile Number</label>
+<input type="tel" placeholder="Enter mobile number" required>
+
+<label>Fashion Category</label>
+<select>
+<option>Men's Fashion</option>
+<option>Women's Fashion</option>
+<option>Kids' Fashion</option>
+</select>
+
+<label>Product Type</label>
+<select>
+<option>Shirts</option>
+<option>T-Shirts</option>
+<option>Sarees</option>
+<option>Kurtis</option>
+<option>Jeans</option>
+<option>Dresses</option>
+<option>Footwear</option>
+<option>Accessories</option>
+</select>
+
+<label>Size</label>
+<select>
+<option>XS</option>
+<option>S</option>
+<option>M</option>
+<option>L</option>
+<option>XL</option>
+<option>XXL</option>
+</select>
+
+<label>Colour Preference</label>
+<input type="text" placeholder="Enter preferred colour">
+
+<label>Quantity</label>
+<input type="number" min="1" value="1">
+
+<label>Price Range</label>
+<select>
+<option>Below Rs. 500</option>
+<option>Rs. 500 - Rs. 1,000</option>
+<option>Rs. 1,000 - Rs. 2,500</option>
+<option>Above Rs. 2,500</option>
+</select>
+
+<label>Delivery Address</label>
+<textarea placeholder="Enter complete address"></textarea>
+
+<label>Delivery Option</label>
+<select>
+<option>Normal Delivery</option>
+<option>Express Delivery</option>
+</select>
+
+<label>Payment Method</label>
+<select>
+<option>UPI</option>
+<option>Credit Card</option>
+<option>Debit Card</option>
+<option>Cash on Delivery</option>
+</select>
+
+<label>Return or Exchange Request</label>
+<textarea placeholder="Enter your request"></textarea>
+
+<button type="submit">Buy Now</button>
+</form>
+</div>
+</body>
+</html>

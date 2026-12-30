@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hotel Room Booking</title>
+<style>
+body {
+ margin:0;
+ font-family:Arial;
+ background:linear-gradient(120deg,#ff758c,#ffb199,#ffd166);
+ color:#4a1930;
+}
+header {
+ background:#8c1c4a;
+ color:white;
+ text-align:center;
+ padding:22px;
+}
+nav {
+ background:#c9184a;
+ padding:15px;
+ text-align:center;
+}
+nav a {
+ color:white;
+ margin:15px;
+ text-decoration:none;
+}
+.hero img {
+ width:100%;
+ height:350px;
+ object-fit:cover;
+}
+.container {
+ background:#fff5f7;
+ width:75%;
+ margin:25px auto;
+ padding:25px;
+ border-radius:18px;
+}
+input,select,textarea {
+ width:95%;
+ padding:12px;
+ margin:8px 0 15px;
+ border:1px solid #e5989b;
+ border-radius:7px;
+}
+button {
+ background:#c9184a;
+ color:white;
+ padding:12px 25px;
+ border:0;
+ border-radius:8px;
+}
+h2 {color:#c9184a;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🏨 Dream Stay Hotel</h1>
+<p>Your Comfort Is Our Priority</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Rooms</a>
+<a href="#">Facilities</a>
+<a href="#">Booking</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="hero">
+<img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32">
+</div>
+
+<div class="container">
+<h2>Guest Registration</h2>
+<form>
+
+<label>Full Name</label>
+<input type="text" placeholder="Enter your name">
+
+<label>Email</label>
+<input type="email">
+
+<label>Mobile Number</label>
+<input type="tel">
+
+<label>Password</label>
+<input type="password">
+
+<h2>Room Booking Details</h2>
+
+<label>Destination / City</label>
+<input type="text" placeholder="Enter city">
+
+<label>Check-in Date</label>
+<input type="date">
+
+<label>Check-out Date</label>
+<input type="date">
+
+<label>Number of Guests</label>
+<input type="number" min="1">
+
+<label>Room Type</label>
+<select>
+<option>Select Room</option>
+<option>Single Room</option>
+<option>Double Room</option>
+<option>Deluxe Room</option>
+<option>Luxury Suite</option>
+</select>
+
+<label>Room Quantity</label>
+<input type="number" min="1">
+
+<label>Facilities Required</label>
+<select>
+<option>Choose Facility</option>
+<option>Swimming Pool</option>
+<option>Free Wi-Fi</option>
+<option>AC and Breakfast</option>
+<option>All Facilities</option>
+</select>
+
+<label>Payment Method</label>
+<select>
+<option>Credit Card</option>
+<option>Debit Card</option>
+<option>UPI</option>
+<option>Cash at Hotel</option>
+</select>
+
+<label>Special Requests</label>
+<textarea rows="3"></textarea>
+
+<button type="submit">Book Room</button>
+<button type="reset">Clear</button>
+</form>
+</div>
+</body>
+</html>
